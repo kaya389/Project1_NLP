@@ -1,0 +1,85 @@
+1. Task
+A local LLM reads a Turkish news text and returns one JSON object with four fields:
+
+Field	Content
+kategori	One of five classes
+haberin_başrolündeki_kurum_ya_da_kişi_ismi	The main person or institution (one name, or null)
+haberin_geçtiği_yer_ya_da_yerlerin_adı	A list of places (max. 4)
+halk_icin_olumlu_bir_haber_mi	true if the main event is good for the public
+We run the same task in two settings, prompt-only and schema-constrained, and compare format validity and accuracy.
+
+2. Data
+100 Turkish news articles from one news website. There are 20 articles from each of five sections: bilim ve teknoloji, dünya, emek - sermaye, gündem, kültür sanat. The website section is the gold category.
+We cleaned the texts by hand. We removed links to other articles, dates, author names, empty lines and headlines. Headlines make the task too easy, so we removed them.
+Two items (dunya_15, dunya_16) have the same text. We kept both as a repeat check.
+Length with the prompt: 629 to 5,264 tokens (mean 1,887).
+load_news() in runner.py reads the file into 100 (id, text) pairs. pick_items() shuffles them with seed 42.
+3. Gold Labels and Matching Rules
+Annotation. [CHECK] An LLM made the first draft of the entity labels. I then checked and corrected each item by hand with these rules:
+
+Actor: the one person or institution at the center of the event. Full name, with no case suffix. null if there is no clear actor.
+Places: countries, cities and regions where the event happens. No suffix ("ABD", not "ABD'de"). Institutions (BM, NATO, OECD) are not places. Add "Türkiye" when the event happens in Türkiye. Put the most important place first, and write max. 4.
+Positive: true when the main event is good for the public.
+Matching.
+
+Turkish lower case (tr_lower): replace İ→i and I→ı, then apply lower() and strip().
+Category: exact string match.
+Places: exact match for each name after lower case. Order is not important. We count correct, extra and missing places over all 100 items and calculate precision, recall and F1.
+Actor: partial match, so the answer is correct if one name contains the other. A table of 6 aliases connects two forms of one name (e.g. "SPK" = "Sermaye Piyasası Kurulu"). We also give the exact-match score.
+Positive: exact boolean match.
+A broken answer (no JSON) counts as wrong in all fields.
+4. Setup (Reproducibility)
+Item	Value
+Model	hf.co/unsloth/Qwen3.5-4B-GGUF:Q4_K_M (4.21B parameters)
+Quantization	Q4_K_M (from the tag and ollama show)
+Ollama version	0.40.16
+temperature	0 (1.0 also in the live test)
+seed	42
+num_ctx	8192 (the longest input is 5,264 tokens)
+think / stream	false / false
+top_k, top_p	Ollama defaults (the Modelfile sets no parameters)
+Pilot model 2	hf.co/yusufbaykaloglu/qwen3.5-4b-turkish-sft-gguf:Q4_K_M
+Hardware	[FILL: CPU / GPU / RAM]
+We made the prompt-only run before we added the seed. At temperature 0 the model always selects the most probable token, so the seed has no effect. We tested this: five repeats at temperature 0 gave the same output as the full run.
+
+5. Method
+Prompt. A Turkish system prompt and a Turkish user prompt. The user prompt shows the JSON template, one rule for each field and the five allowed categories. It also says "write nothing outside the JSON". We wrote the prompt in Turkish because with an English prompt the model can write English names ("USA" instead of "ABD"), and these do not match the gold labels. We set think to false, because thinking makes the answer slower and the thinking text can get into the output.
+
+Two settings. The prompt and the parameters are the same. Only the format parameter is different.
+
+Prompt-only: no format parameter.
+Schema-constrained: format is a JSON schema. All four fields are required. kategori is a string from the five allowed values (enum). The actor is a string or null. Places are a list of strings, max. 4. Positive is a boolean.
+Cleaning and parsing (parse_answer in puanla.py):
+
+Apply json.loads to the raw text. If the result is an object, it is a raw success.
+If not, remove the ```json and ``` marks.
+Find the first { and delete the text before it.
+Use raw_decode to read the first complete object. It ignores any text after the object.
+If this fails, soft_fix removes a comma before } or ] and changes True/False/None to true/false/null. Then we try again.
+If all steps fail, the answer is "broken".
+Each step is in a try/except block, so a bad answer cannot stop the run.
+
+Metrics. Raw parse rate (json.loads only). Parse rate after cleaning. Schema validity (all four fields are present and each has the correct type). Category accuracy and macro-F1. Place F1. Actor accuracy. Positive accuracy.
+
+Experiment
+Ask only the category (long labels), 100 items	73% vs. 76% with four fields. McNemar test (paired correct/wrong answers): p = 0.629, so there is no clear difference. The run is 2× faster (18.7 s vs. 34.1 s; 15 vs. 95 output tokens).
+Only the category, one-word labels ("bilim", "emek", …)	65% vs. 73% with long labels (p = 0.115). One answer was outside the list ("ekonomi").
+Same item 5 times, temperature 0	5 identical answers, the same as in the full run.
+Same item 5 times, temperature 0.8 (no fixed seed)	5 different answers. The category changed once, and the actor was null once. "BM" was a place in all answers, also at temperature 0.
+Duplicate items dunya_15 / dunya_16	Identical answers. Each request is independent, and the model sees no history.
+Input length vs. time	826 tokens: 21.7 s. 3,418 tokens: 51.2 s. The output length stayed almost the same (90–97 tokens), so the time increases by approx. 12 s for each 1,000 input tokens.
+
+With the format parameter, Ollama allows only tokens that keep the output valid for the schema. This guarantees the format, but it does not give the model more knowledge. Accuracy can change in only three ways:
+
+Broken answers are repaired. A broken answer counts as wrong in all fields, so the schema can increase accuracy. For our base model this effect is zero, because all 100 prompt-only answers were already valid. The Turkish SFT model gave 0/15 raw valid answers, so there the effect is large.
+The enum blocks answers outside the list. An answer like "ekonomi" is not possible any more. But the model must then select one of the five classes, and that can still be wrong. An example is a sports article, because we have no sports class.
+The token path can change. If the schema blocks the token that the model prefers, the model must select a different token, and all later tokens can then change. This can make a field better or worse.
+Our result: [FILL: "Category accuracy changed from 76.0% to X% and place F1 from 75.7% to Y%."] For a model that already follows the format, the schema mainly makes the output more reliable. It does not make the model more accurate. [Change this sentence if your numbers show a large difference.]
+
+9. Limitations
+100 items and one annotator. Differences smaller than approx. 8 points are not significant.
+An LLM made the first draft of the entity labels.
+We added 4 alias pairs after we saw the full-run errors. This makes the actor score optimistic (58% without the aliases).
+The 15 pilot items are also in the test set. We used the pilot to select the model.
+The system prompt has no space between some sentences ("döndürürsün.JSON"). We used the same prompt in both settings, so the comparison stays fair.
+Files: runner.py (model runs), puanla.py (parsing and scoring), ek_kosular.py (extra runs), analiz.py (McNemar and confusion tables), live_test.py (live tests), cevap_anahtari.json (gold labels), news_dataset.txt, results/.
