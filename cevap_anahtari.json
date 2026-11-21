@@ -1,0 +1,1039 @@
+[
+    {
+        "hangi_haber": "bilim_teknoloji_1",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Donald Trump",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_2",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Eduardo Eizirik",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Bolivya",
+            "Peru",
+            "Güney Amerika"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_3",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Anthropic",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Çin"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_4",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "OECD",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_5",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "OpenAI",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_6",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "YÖK",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_7",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "BM Genel Kurulu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Afrika",
+            "ABD",
+            "Ukrayna"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_8",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Savaş Sarıaltun",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Diyarbakır",
+            "Ergani",
+            "Çayönü"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_9",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "İsrail",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İsrail",
+            "Gazze",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_10",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Meta",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Avustralya",
+            "İngiltere",
+            "Güney Kore"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_11",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "FDA",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_12",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Ukrayna ordusu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Ukrayna",
+            "Rusya",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_13",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Jason Arday",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Britanya",
+            "Cambridge",
+            "Oxford"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_14",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "SMIC",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Çin",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_15",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_16",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Boğaziçi Üniversitesi",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_17",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "CNSA",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Ay",
+            "Çin",
+            "Pekin"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_18",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Palantir",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_19",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Yuri Gagarin",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Sovyetler Birliği",
+            "Kazakistan",
+            "Baykonur",
+            "Moskova"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "bilim_teknoloji_20",
+        "kategori": "bilim ve teknoloji",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "ABD",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Ay",
+            "Mars"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_1",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Azerbaycan",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Azerbaycan",
+            "Türkiye",
+            "BAE"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_2",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "APA",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Azerbaycan",
+            "Türkiye",
+            "Ankara",
+            "Bakü"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_3",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Ensarullah",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Suudi Arabistan",
+            "Yemen"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_4",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Donald Trump",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "İran"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_5",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "EUFOR",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Bosna Hersek",
+            "Brcko"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_6",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Fransa Senatosu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Fransa",
+            "Arnavutluk",
+            "Avrupa"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_7",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Liman işçileri",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İtalya",
+            "Fransa",
+            "Yunanistan",
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "dunya_8",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Renfe",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İspanya",
+            "Madrid",
+            "Sevilla",
+            "Urda"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_9",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Flavio Bolsonaro",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Brezilya",
+            "ABD",
+            "Miami"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_10",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Savannah River Sahası",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Güney Karolina",
+            "Aiken"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_11",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Abdullah Öcalan",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Irak",
+            "Suriye",
+            "İran"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_12",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Cezayir",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Cezayir",
+            "Nijer",
+            "Sahel"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_13",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "BM Genel Kurulu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Küba",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "dunya_14",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Katolik Kilisesi",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Küba",
+            "Vatikan",
+            "ABD",
+            "Almanya"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "dunya_15",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mike Waltz",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Küba",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_16",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mike Waltz",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Küba",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_17",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Binyamin Netanyahu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İsrail",
+            "İran"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_18",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Wes Streeting",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İngiltere",
+            "Rusya",
+            "Ukrayna"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_19",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Binyamin Netanyahu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İsrail"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "dunya_20",
+        "kategori": "dünya",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "HTŞ",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Suriye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_1",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Binance",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_2",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "ŞUA Yapı",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_3",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Antalya",
+            "Kepez"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_4",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "DEM Parti",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_5",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "BlackRock",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İsrail",
+            "Gazze"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_6",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Aura Portföy",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Finlandiya"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_7",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "SPK",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_8",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "AKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_9",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Pasifik Holding",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_10",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "İmbat Madencilik",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Soma",
+            "Ankara",
+            "Manisa"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_11",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "İsmail Gilani",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Konya",
+            "Cihanbeyli",
+            "Afganistan"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_12",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mevlüt Çetin İnşaat",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Antalya",
+            "Kepez"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_13",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Yağız Yıldız",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Karabük"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_14",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "SPK",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_15",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Erman Çete",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_16",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Nusret Altınbaş",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul",
+            "Kıbrıs"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_17",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_18",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "KALEV Okulları",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "emek_sermaye_19",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Nida Seramik",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Eskişehir"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "emek_sermaye_20",
+        "kategori": "emek - sermaye",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "AKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_1",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Bakırköy Belediyesi",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul",
+            "Bakırköy"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_2",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Sarıgül ailesi",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_3",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Korkusuz",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "SSCB"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_4",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Tera Grubu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_5",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mekin Büyükdeniz",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İspanya",
+            "Tarragona"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_6",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Ahmet Özer",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul",
+            "Esenyurt"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_7",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "TKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara",
+            "İstanbul",
+            "İzmir"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "gundem_8",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "AKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_9",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Kuzey Kıbrıs Dışişleri Bakanlığı",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Kuzey Kıbrıs",
+            "Güney Kıbrıs",
+            "Filistin"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_10",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "İlham Aliyev",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Azerbaycan",
+            "Türkiye",
+            "Ankara",
+            "Bakü"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_11",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Nevşehir",
+            "Göreme",
+            "Kapadokya"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_12",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "AKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Suudi Arabistan",
+            "Libya",
+            "Yemen"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_13",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "İdris Akbıyık",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Muğla"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_14",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Tera Holding",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Almanya",
+            "Düsseldorf",
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_15",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Sinem Dedetaş",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İstanbul",
+            "Üsküdar"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "gundem_16",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_17",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Kemal Kılıçdaroğlu",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_18",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Rıza Bey Apartmanı",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İzmir",
+            "Bayraklı"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "gundem_19",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "TKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara",
+            "İstanbul",
+            "İzmir"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "gundem_20",
+        "kategori": "gündem",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Nagehan Alçı",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_1",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Cebren RF-34",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_2",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Münih Radyo Orkestrası",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Almanya",
+            "Münih",
+            "İsrail"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_3",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Cem Akaş",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_4",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Macklemore",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İngiltere",
+            "İrlanda",
+            "Londra",
+            "Dublin"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_5",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Hatice İkinci",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_6",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mustafa Kemal Erdemol",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara",
+            "ABD"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_7",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Yusuf Şaylan",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Anadolu"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_8",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Altın Portakal Film Festivali",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Antalya"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_9",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "AKP",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_10",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Warner Bros. Discovery",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "Hollywood",
+            "Karadeniz",
+            "Rize"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_11",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Cegerxwîn",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Suriye",
+            "Mardin",
+            "Kamışlı",
+            "İsveç"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_12",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Taylan Ferhat Adıgüzel",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Eskişehir"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_13",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_14",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Yusuf Şaylan",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Anadolu",
+            "İsfahan",
+            "Mostar",
+            "Vişegrad"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_15",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "The Diplomat",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "ABD",
+            "İngiltere",
+            "Grönland",
+            "Danimarka"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_16",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": null,
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "İzmir"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_17",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Sally Rooney",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "İngiltere",
+            "İrlanda",
+            "Filistin"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": true
+    },
+    {
+        "hangi_haber": "kultur_sanat_18",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Dipnot Yayınları",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_19",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Mustafa Kemal Erdemol",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    },
+    {
+        "hangi_haber": "kultur_sanat_20",
+        "kategori": "kültür sanat",
+        "haberin_başrolündeki_kurum_ya_da_kişi_ismi": "Alpay",
+        "haberin_geçtiği_yer_ya_da_yerlerin_adı": [
+            "Türkiye",
+            "Ankara",
+            "İstanbul"
+        ],
+        "halk_icin_olumlu_bir_haber_mi": false
+    }
+]
